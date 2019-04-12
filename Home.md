@@ -2,6 +2,8 @@
 The primary motivation is trackday riding of my motorcycle.  In 2016 after about 14 years away I returned to the track with a 2000 ZX-6R motorcycle and I wanted to track lap times.  I found Race Chrono app and installed it on my old Galaxy Nexus Android phone.  I quickly realized I needed a better GPS than what the phone includes and started to look at BlueTooth GPS units.  I work for a software company and was noodling around with Arduinos etc at the time and looking into the BT GPS I started to wonder if I could make something rather than buy something and that was the start of what became my data logger...
 
 # My Data Logger history
+Each winter I update my logger ideas with the idea to implement them in the coming track season.  Below I document each version I have created to date and the good or bad parts of each.
+
 ## 2016 Version 0.5 - GPS Only
 * Board:          Arduino Uno
 * BT Board:       HC-05
@@ -22,12 +24,14 @@ This version was the first time I noticed the $RC sentences you can send to Race
 * BT Board:       RN42 XBee breakout
 * GPS:            Venus 838 based GPS board from Tindie
 * IMU:            BNO-055 breakout board
+* ADC:            External ADS1115 breakout board
 
 ## 2018 Version 3.0 - GPS + RC3
 * Board:          ESP32
 * BT Board:       Built-in with ESP32
 * GPS:            Venus 838 based GPS board from Tindie
 * IMU:            BNO-055 breakout board
+* ADC:            External ADS1115 breakout board
 
 ## 2019 Experiment - Raspberry Pi
 * Board:          RPI Model 3B+
@@ -40,12 +44,14 @@ This version was the first time I noticed the $RC sentences you can send to Race
 * BT Board:       Built-in with ESP32
 * GPS:            Venus 838 based GPS board from Tindie
 * IMU:            [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
+* ADC:            External ADS1115 breakout board
 
 ## 2019 Version 4.0 - GPS + RC3, SD-Card, RAW logging output (DL1), VBO output
 * Board:          Teensy 3.6
 * BT Board:       RN42 XBee breakout
 * GPS:            Venus 838 based GPS board from Tindie
 * IMU:            [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
+* ADC:            Built-in ADC of Teensy 3.6
 
 # Current (V4) Data Logger Details 
 ![Data Logger Board](https://github.com/j-e-f-f-williams/TrackDAQ/blob/master/Wiki/WorkingBoard.jpg)
