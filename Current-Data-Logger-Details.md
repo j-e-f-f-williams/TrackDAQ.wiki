@@ -5,20 +5,20 @@ I started with this initial list of wants...
 
 * Inputs
   * GPS at 20-25hz
-** IMU sensor
-*** Accelerometer, Gyro, Magnetometer
-*** Pitch, Roll, Yaw
-*** Temperature
-** Throttle Position Sensor
-** Front brake pressure
-** Gear number
-** Suspension movement (front and rear)
-** (future) O2 sensor
-** (future) Tire temp (front and rear)
+  * IMU sensor
+    * Accelerometer, Gyro, Magnetometer
+    * Pitch, Roll, Yaw
+    * Temperature
+  * Throttle Position Sensor
+  * Front brake pressure
+  * Gear number
+  * Suspension movement (front and rear)
+  * (future) O2 sensor
+  * (future) Tire temp (front and rear)
 * Outputs
-** GPS at 20-25hz
-** RC3 to Race Chrono app at 50hz
-** logging to SD Card of all data at 100+hz
+  * GPS at 20-25hz
+  * RC3 to Race Chrono app at 50hz
+  * logging to SD Card of all data at 100+hz
 
 # Implementation Details
 
