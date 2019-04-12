@@ -39,7 +39,7 @@ This version was the first time I noticed the $RC sentences you can send to Race
 * Board:          ESP32
 * BT Board:       Built-in with ESP32
 * GPS:            Venus 838 based GPS board from Tindie
-* IMU:            BNO-055 breakout board
+* IMU:            [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
 
 ## 2019 Version 4.0 - GPS + RC3, SD-Card, RAW logging output (DL1), VBO output
 * Board:          Teensy 3.6
