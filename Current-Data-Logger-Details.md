@@ -1,6 +1,7 @@
 ![Data Logger Board](https://github.com/j-e-f-f-williams/TrackDAQ/blob/master/Wiki/WorkingBoard.jpg)
 
 # Initial Requirements
+I started with this initial list of wants...
 
 * Inputs
 ** GPS at 20-25hz
