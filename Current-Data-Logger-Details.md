@@ -4,7 +4,7 @@
 I started with this initial list of wants...
 
 * Inputs
-* * GPS at 20-25hz
+  * GPS at 20-25hz
 ** IMU sensor
 *** Accelerometer, Gyro, Magnetometer
 *** Pitch, Roll, Yaw
