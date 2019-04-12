@@ -74,7 +74,7 @@ The Teeny can also be seen as an MTP USB device so when I want the files off the
 
 ![Schematic](https://github.com/j-e-f-f-williams/TrackDAQ/blob/master/Wiki/BoardSchematic.jpg)
 
-[PCB Design](https://github.com/j-e-f-f-williams/TrackDAQ/blob/master/Wiki/BoardDesign.jpg)
+![PCB Design](https://github.com/j-e-f-f-williams/TrackDAQ/blob/master/Wiki/BoardDesign.jpg)
 
 ![Assembled PCB](https://github.com/j-e-f-f-williams/TrackDAQ/blob/master/Wiki/Board.jpg)
 
