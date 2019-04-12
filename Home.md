@@ -46,7 +46,7 @@ This version was the first time I noticed the $RC sentences you can send to Race
 * IMU:            [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
 * ADC:            External ADS1115 breakout board
 
-## 2019 Version 4.0 - GPS + RC3, SD-Card, RAW logging output (DL1), VBO output
+## 2019 Version 4.0 - GPS + RC3, SD-Card, RAW logging output (DL1), VBO (RaceLogic) output
 * Board:          Teensy 3.6
 * BT Board:       RN42 XBee breakout
 * GPS:            Venus 838 based GPS board from Tindie
