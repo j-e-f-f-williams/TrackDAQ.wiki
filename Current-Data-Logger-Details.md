@@ -70,7 +70,7 @@ So if I want to log data to the SD Card there are several formats I want to cons
 The Teeny can also be seen as an MTP USB device so when I want the files off the device I can just connect using USB and download the files like you would get pictures off a digital camera.
 
 # My Data Logger PCB
-     The V4 data logger is the first that I have created a specific PCB for.  Previous versions I have used prototyping solder boards and a nest of wires to create a board to mount somewhere on the bike.  For V4 I used KiCAD and created a PCB and got it created using one of the China based PCB providers.
+The V4 data logger is the first that I have created a specific PCB for.  Previous versions I have used prototyping solder boards and a nest of wires to create a board to mount somewhere on the bike.  For V4 I used KiCAD and created a PCB and got it created using one of the China based PCB providers.
 
 ![Schematic](https://github.com/j-e-f-f-williams/TrackDAQ/blob/master/Wiki/BoardSchematic.jpg)
 
