@@ -53,6 +53,8 @@ This version was the first time I noticed the $RC sentences you can send to Race
 * IMU:            [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
 * ADC:            Built-in ADC of Teensy 3.6
 
+Details on dedicated page for this:  [Current Logger Details](https://github.com/j-e-f-f-williams/TrackDAQ/wiki/Current-Data-Logger-Details)
+
 
 
 
